@@ -1,0 +1,14 @@
+condition,mode,top_k,model_version,tp,fp,fn,tn,errors,precision,recall,f1,accuracy,flag_rate,grounding_rate,basis_conflict,basis_omission,basis_none,seconds
+demo,demo,3,demo-heuristic-v1,16,0,8,6,0,1.0,0.667,0.8,0.733,0.533,1.0,0,16,0,2.0
+openai_noret,openai,0,gpt-4o-mini-2024-07-18,24,0,0,6,0,1.0,1.0,1.0,1.0,0.8,0.0,0,0,24,66.1
+openai_k1,openai,1,gpt-4o-mini-2024-07-18,24,0,0,6,0,1.0,1.0,1.0,1.0,0.8,0.417,4,6,14,79.5
+openai_full,openai,3,gpt-4o-mini-2024-07-18,24,0,0,6,0,1.0,1.0,1.0,1.0,0.8,0.5,4,8,12,84.3
+openai_k5,openai,5,gpt-4o-mini-2024-07-18,24,0,0,6,0,1.0,1.0,1.0,1.0,0.8,0.625,6,9,9,84.7
+anthropic_noret,anthropic,0,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,6.9
+anthropic_k1,anthropic,1,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,15.1
+anthropic_full,anthropic,3,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,20.2
+anthropic_k5,anthropic,5,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,16.2
+gemini_noret,gemini,0,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,4.2
+gemini_k1,gemini,1,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,17.3
+gemini_full,gemini,3,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,20.7
+gemini_k5,gemini,5,,0,0,0,0,30,0.0,0.0,0.0,0.0,0.0,,0,0,0,22.6
