@@ -179,11 +179,15 @@ def main():
                 cols = ["index", "email_body", "label", "scope_creep",
                         "risk_level", "reference_scope_line",
                         "evidence_basis", "grounded", "grounding_score",
-                        "justification", "model"]
+                        "justification", "model", "error"]
                 w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
                 w.writeheader()
                 for e, r in zip(emails, results):
                     w.writerow({**r, "label": e["label"]})
+            errs = [r.get("error", "") for r in results
+                    if r.get("scope_creep") == "error"]
+            if errs:
+                print(f"  {len(errs)} error(s); first: {errs[0][:200]}")
             print(f"  P={m['precision']} R={m['recall']} F1={m['f1']} "
                   f"grounding={m['grounding_rate']}")
 

@@ -1,0 +1,9 @@
+condition,mode,top_k,model_version,tp,fp,fn,tn,errors,precision,recall,f1,accuracy,flag_rate,grounding_rate,basis_conflict,basis_omission,basis_none,seconds
+anthropic_noret,anthropic,0,claude-haiku-4-5-20251001,15,0,9,6,0,1.0,0.625,0.769,0.7,0.5,0.0,0,0,15,89.2
+anthropic_k1,anthropic,1,claude-haiku-4-5-20251001,21,0,3,6,0,1.0,0.875,0.933,0.9,0.7,1.0,1,20,0,106.2
+anthropic_full,anthropic,3,claude-haiku-4-5-20251001,16,0,8,6,0,1.0,0.667,0.8,0.733,0.533,1.0,1,15,0,109.5
+anthropic_k5,anthropic,5,claude-haiku-4-5-20251001,18,0,6,6,0,1.0,0.75,0.857,0.8,0.6,1.0,2,16,0,113.5
+gemini_noret,gemini,0,gemini-3.5-flash-lite,15,0,7,6,2,1.0,0.682,0.811,0.75,0.5,0.0,0,0,15,103.9
+gemini_k1,gemini,1,gemini-3.5-flash-lite,18,0,3,5,4,1.0,0.857,0.923,0.885,0.6,0.944,1,16,1,110.4
+gemini_full,gemini,3,gemini-3.5-flash-lite,18,0,1,6,5,1.0,0.947,0.973,0.96,0.6,1.0,4,14,0,105.4
+gemini_k5,gemini,5,gemini-3.5-flash-lite,21,0,3,6,0,1.0,0.875,0.933,0.9,0.7,1.0,8,13,0,81.6
